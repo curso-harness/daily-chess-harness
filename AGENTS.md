@@ -10,6 +10,7 @@ Página web com o problema de xadrez do dia do Lichess. O jogador move as peças
 
 ## O que é pronto
 
+- Antes de programar, ler a tarefa em `tarefas/` e listar os critérios que vai cumprir.
 - `npm run check` verde.
 - Cada critério de aceite da tarefa (`tarefas/`) com a sua prova.
 - Dizer o que não foi conferido. "Pronto" sem prova não é pronto.
